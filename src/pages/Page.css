@@ -1,0 +1,29 @@
+.page { padding-top: 68px; min-height: 100vh; display: flex; flex-direction: column; }
+
+.page-hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 72px 0 56px;
+}
+.page-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.page-eyebrow {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--blue-mid);
+  margin-bottom: 16px;
+}
+.page-title {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--white);
+  line-height: 1.2;
+}
+
+.page-body { flex: 1; background: var(--white); padding: 64px 0 100px; }
+.page-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
